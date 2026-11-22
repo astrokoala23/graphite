@@ -1,3 +1,6 @@
+# Importing like this for backwards compatibility
+__lazy_modules__ = ["matplotlib"]
+
 import numpy as np
 import matplotlib.pyplot as plt
 
