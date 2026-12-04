@@ -2,11 +2,12 @@ from models.linreg import *
 import numpy as np
 
 # Dummy training data
-X = np.array([[1.0, 3.0], [2.5, 7.5], [2.1, -0.5]])
-y_true = np.array([[1.0], [2.0], [0.5]])
+X_train = np.array([1, 2, 3])
+y_train = np.array([1, 4, 9])
 
-lin = LinearRegressionNormal()
-lin.fit(X, y_true)
+lin = LinearRegressionGD()
+lin.fit(X_train, y_train)
 
+X_test = np.array([10.0])
 
-print(f"Final Predictions: \n{lin.predict(X)}")
+print(f"Final Predictions: \n{lin.predict(X_test)}")
